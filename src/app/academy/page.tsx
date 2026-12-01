@@ -150,7 +150,7 @@ export default function AcademyPage() {
 
               <div className="flex flex-wrap items-center gap-4">
                 <a
-                  href="https://chat.whatsapp.com/BbKNlFjHcUQ2uBucvWzjXX"
+                  href="https://chat.whatsapp.com/E2YxPINl8A55Jcxb6wN0bo?s=cl&p=a&mlu=4&ilr=4"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="px-6 py-3 rounded-full bg-slate-900 hover:bg-slate-800 text-white font-semibold text-xs tracking-wider uppercase font-mono flex items-center gap-2 transition-all shadow-md"

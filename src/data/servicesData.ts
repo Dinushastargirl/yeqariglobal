@@ -86,9 +86,9 @@ export const servicesData: Record<string, ServiceItem> = {
         deliverables: ["Edge caching configuration", "Next-gen AVIF/WebP image pipeline", "Zero-layout-shift (CLS) layout audit"]
       },
       {
-        title: "Brand-Aligned Interactive Motion",
-        description: "Tasteful micro-interactions, canvas/WebGL visual accents, and responsive layout ergonomics that command respect without degrading accessibility.",
-        deliverables: ["Framer Motion animations", "Cross-browser regression testing", "Full WCAG 2.1 AA accessibility compliance"]
+        title: "Smart Lead Capture, AI Chat & Interactive Motion",
+        description: "Conversion-engineered landing flows with embedded AI qualification assistants, WhatsApp/CRM lead routing, and tasteful micro-interactions without degrading accessibility.",
+        deliverables: ["Embedded AI lead-capture & CRM hooks", "Framer Motion animations & WCAG 2.1 AA audit", "GEO/AEO & JSON-LD search readiness"]
       }
     ],
     keyCapabilities: [
@@ -573,14 +573,14 @@ export const servicesData: Record<string, ServiceItem> = {
         deliverables: ["Custom API bridge services", "Bi-directional data sync engines", "Dead-letter replay queues"]
       },
       {
-        title: "Enterprise ERP & CRM Synchronizers",
-        description: "Deep integrations with platforms like Salesforce, HubSpot, SAP, NetSuite, Zoho, Stripe, and QuickBooks.",
-        deliverables: ["Field-to-field mapping architecture", "Real-time webhook listener services", "Audit trail dashboard"]
+        title: "Legacy System Wrapping & ERP/CRM Sync",
+        description: "Safely wrap and modernize legacy ERPs, POS, and back-office platforms (IFS, SAP, NetSuite, Zoho, HubSpot, QuickBooks) so AI and cloud apps interact via clean APIs without risky rip-and-replace.",
+        deliverables: ["Legacy API wrapper gateways", "Field-to-field mapping architecture", "Real-time webhook & audit trail dashboard"]
       },
       {
-        title: "Payment Gateway & Financial Pipeline Integration",
-        description: "Integrating global and local payment processors (Stripe, PayPal, PayHere, Adyen) with automated invoicing, tax calculation, and ledger reconciliation.",
-        deliverables: ["PCI-compliant tokenization pipelines", "Automated receipt & invoice triggers", "Bank ledger reconciliation scripts"]
+        title: "WhatsApp, Payment & Financial Pipeline Integration",
+        description: "Connect WhatsApp Business API, global/local payment processors (Stripe, PayPal, PayHere, Adyen), automated invoicing, and ledger reconciliation.",
+        deliverables: ["WhatsApp & omnichannel webhook routing", "PCI-compliant tokenization & invoice triggers", "Bank ledger reconciliation scripts"]
       }
     ],
     keyCapabilities: [
@@ -628,73 +628,73 @@ export const servicesData: Record<string, ServiceItem> = {
     title: "Automation & Digital Systems",
     division: "YEQARI IT INFRASTRUCTURE",
     divisionSlug: "it-infrastructure",
-    divisionDescription: "Autonomous operational workflows, robotic process automation, data scrapers, and digital execution systems that run 24/7.",
-    tagline: "Replace repetitive manual labor with deterministic, autonomous digital automation pipelines.",
-    heroSummary: "Human intellect should be spent on strategic decisions, not copying numbers between browser tabs. YEQARI architects and deploys autonomous automation systems, background cron workers, document processors, and event-driven triggers that execute operational workflows with 100% precision 24 hours a day.",
+    divisionDescription: "Intelligent Document Execution (IDE), ERP/back-office workflow orchestration, robotic process automation, and autonomous execution pipelines.",
+    tagline: "Eliminate manual data-entry bottlenecks with Intelligent Document Execution and end-to-end workflow automation.",
+    heroSummary: "Operations-heavy teams should not lose thousands of hours re-keying invoices, reconciling VAT, or updating CRMs by hand. YEQARI architects Intelligent Document Execution (IDE) layers and workflow orchestration pipelines (n8n, Make, custom event workers) that handle intake, context extraction, rule validation, exception routing, and ERP/CRM sync 24/7.",
     problemSolved: {
-      headline: "The Stagnation of Manual Operational Toil",
+      headline: "The Stagnation of Manual Paperwork & Operational Toil",
       points: [
         {
-          issue: "Expensive Human Bottlenecks",
-          impact: "Hiring more staff just to manually format reports, send confirmation emails, and update CRM records scales headcount cost without increasing leverage."
+          issue: "Messy Paperwork & ERP Data-Entry Bottlenecks",
+          impact: "Finance, trade, and manufacturing teams spend hours manually matching supplier invoices against POs/GRNs, reconciling VAT schedules, and chasing customs or broker paperwork."
         },
         {
-          issue: "Fatigue-Induced Errors in Data Entry",
-          impact: "Manual data entry inevitably introduces typos, missed approvals, and delayed follow-ups that degrade customer trust."
+          issue: "Fatigue-Induced Errors & Compliance Risk",
+          impact: "Manual data entry inevitably introduces duplicate invoice payments, mismatched tax evidence, missed customs deadlines, and delayed lead follow-ups."
         },
         {
-          issue: "Slow Reaction Time to Critical Events",
-          impact: "When critical leads or system alerts wait hours for a human to notice them, conversion rates plummet and issues escalate."
+          issue: "Disconnected Sales, POS & Back-Office Systems",
+          impact: "When inbound web or WhatsApp inquiries, CRM stages, and inventory/billing systems aren't orchestrated, conversion rates drop and operations stall."
         }
       ]
     },
     whatYeqariProvides: [
       {
-        title: "Intelligent Document & Data Processing",
-        description: "Automated extraction and structuring of data from incoming PDF invoices, contracts, receipts, and emails into database records.",
-        deliverables: ["OCR & Document parsing pipelines", "Automated validation filters", "Structured database ingest scripts"]
+        title: "Intelligent Document Execution (AP, VAT & Trade)",
+        description: "End-to-end document pipelines for Accounts Payable (line-item extraction, PO/GRN 3-way matching, duplicate checks), VAT reconciliation, and export shipping/customs workflows.",
+        deliverables: ["Unified document intake & OCR/LLM parsing", "Rule validation & exception routing queues", "Direct ERP/accounting sync (IFS, SAP, QuickBooks, Xero)"]
       },
       {
-        title: "Autonomous Lead & Customer Lifecycles",
-        description: "Instantaneous enrichment of incoming sales leads, automated qualification scoring, personalized CRM routing, and dynamic SMS/email dispatches.",
-        deliverables: ["Real-time lead enrichment hooks", "Automated scheduling workflows", "Multi-channel notification triggers"]
+        title: "Workflow Orchestration (n8n, Make & Custom Workers)",
+        description: "Connect your website, WhatsApp, CRM, POS, and back-office tools into deterministic automated flows covering lead enrichment, CRM updates, inventory sync, and approvals.",
+        deliverables: ["n8n / Make / custom webhook workflows", "Instant lead qualification & calendar routing", "Multi-channel Slack/WhatsApp/Email alerts"]
       },
       {
-        title: "Automated Reporting & Business Intelligence",
-        description: "Scheduled daily and weekly operational digests synthesized from multiple data sources, delivered automatically to Slack, Discord, or Executive inboxes.",
-        deliverables: ["Automated KPI generation pipelines", "Slack/Teams bot alerts", "Automated PDF summary dispatches"]
+        title: "Automated Reporting & Exception Governance",
+        description: "Scheduled KPI digests, compliance audit trails, and human-in-the-loop exception approval consoles so teams only touch true anomalies.",
+        deliverables: ["Audit-ready validation logs", "Automated executive KPI digests", "Human-in-the-loop exception dashboards"]
       }
     ],
     keyCapabilities: [
-      { title: "Event-Driven Worker Clusters", description: "Serverless and Redis-backed task runners executing jobs asynchronously with millisecond latency.", metric: "Instantaneous" },
-      { title: "Automated Error Remediation", description: "Intelligent recovery mechanisms that alert teams only when human intervention is truly indispensable.", metric: "99.9% Auto-Resolved" },
-      { title: "Full Operational Visibility", description: "Audit dashboards providing step-by-step logs of every automated execution, timestamp, and payload.", metric: "100% Traceable" },
-      { title: "Zero Manual Interventions", description: "Workflows designed from the ground up to operate completely autonomously with deterministic outputs.", metric: "24/7 Autonomous" }
+      { title: "PO / GRN / Invoice Matching", description: "Automated 2-way and 3-way line-item verification with duplicate detection before ERP posting.", metric: "Zero Duplicates" },
+      { title: "VAT & Export Compliance", description: "Cross-checking tax evidence, customs declarations, and broker summaries for mismatch detection.", metric: "Audit Ready" },
+      { title: "End-to-End Flow Redesign", description: "Automating the full lifecycle from intake and classification to approval and system sync.", metric: "24/7 Autonomous" },
+      { title: "Full Traceability & Exception Routing", description: "Every extracted field and automated rule carries confidence scores and one-click human review.", metric: "100% Traceable" }
     ],
     typicalProcess: [
-      { step: "01", name: "Operational Workflow Mapping", description: "Shadowing team workflows, timing manual steps, identifying repetitive tasks, and measuring potential ROI.", timeline: "Week 1" },
-      { step: "02", name: "Pipeline Architecture & Rule Definition", description: "Documenting trigger conditions, validation logic, branch paths, and failover notifications.", timeline: "Week 2" },
-      { step: "03", name: "Automation Engineering & Scripting", description: "Writing robust headless scripts, webhook receivers, database queries, and notification engines.", timeline: "Week 3–4" },
-      { step: "04", name: "Dry-Run Validation in Shadow Mode", description: "Running automation in shadow mode alongside human operators to verify 100% output accuracy.", timeline: "Week 4–5" },
-      { step: "05", name: "Full Autonomous Deployment", description: "Handing over execution to the autonomous system with live monitoring and alerting.", timeline: "Week 5" }
+      { step: "01", name: "Operational Workflow & Document Audit", description: "Mapping document volumes, invoice/customs formats, CRM/ERP touchpoints, and quantifying ROI.", timeline: "Week 1" },
+      { step: "02", name: "Validation Rules & Pipeline Blueprint", description: "Defining extraction schemas, PO/VAT matching tolerances, exception paths, and API contracts.", timeline: "Week 2" },
+      { step: "03", name: "Automation & IDE Engineering", description: "Building document parsers, n8n/worker orchestration, and bi-directional ERP/CRM connectors.", timeline: "Week 3–4" },
+      { step: "04", name: "Shadow-Mode Validation", description: "Running automated pipelines alongside human operators to verify extraction and rule parity.", timeline: "Week 4–5" },
+      { step: "05", name: "Production Cutover & Governance", description: "Activating live exception routing, SLA monitoring, and team onboarding.", timeline: "Week 5" }
     ],
     targetAudience: [
-      { profile: "High-Velocity Sales & Marketing Teams", description: "Teams handling hundreds of daily inbound inquiries requiring immediate enrichment and routing." },
-      { profile: "Back-Office Operations & Finance", description: "Teams spending hours every week compiling reports, generating invoices, and auditing receipts." },
-      { profile: "Digital Agencies & Service Businesses", description: "Firms looking to automate onboarding, project kickoffs, and client reporting to scale client load." }
+      { profile: "Finance, Trade & Manufacturing Operations", description: "Enterprises managing high volumes of AP invoices, VAT reconciliations, PO/GRN matching, and export shipping paperwork." },
+      { profile: "Growth SMEs & Digital Agencies", description: "Businesses automating CRM updates, WhatsApp/web lead intake, client onboarding, and billing via n8n/Make." },
+      { profile: "Multi-Branch Retail & Back-Office Teams", description: "Operators syncing POS, inventory, and accounting platforms cleanly without manual CSV reconciliation." }
     ],
     relevantUseCases: [
       {
-        clientType: "Commercial Insurance Brokerage",
-        challenge: "Brokers spent an average of 45 minutes manually extracting policy data from carrier PDF forms to generate quotes.",
-        solution: "Deployed an automated OCR document processing pipeline that extracts policy fields, validates underwriting rules, and pre-populates quotes in 12 seconds.",
-        outcome: "Quote turnaround accelerated by 95%, enabling brokers to close 3.2x more policies per month."
+        clientType: "Export Manufacturing & Finance Operations",
+        challenge: "Finance teams spent days manually matching multi-page supplier invoices against POs, GRNs, and VAT schedules while export shipping packets delayed customs clearance.",
+        solution: "Deployed an Intelligent Document Execution pipeline handling unified intake, line-item extraction, 3-way validation rules, exception routing, and direct ERP sync.",
+        outcome: "Cut invoice and shipping document turnaround by 88% and eliminated duplicate payment leaks."
       },
       {
-        clientType: "SaaS Sales Operations",
-        challenge: "High-value enterprise leads waited an average of 4 hours for a sales rep to manually qualify and respond, leading to low demo attendance.",
-        solution: "Engineered an automated lead enrichment and instant qualification system that pings SDRs on Slack within 8 seconds of submission with calendar links.",
-        outcome: "Demo booking rate increased by 47%, and inbound pipeline value grew by $1.8M in 2 quarters."
+        clientType: "Multi-Channel SME Sales & Service Ops",
+        challenge: "Inbound website and WhatsApp leads waited hours for manual CRM logging and follow-up, causing major pipeline drop-off.",
+        solution: "Built an automated n8n + webhook orchestration system qualifying leads, enriching company data, booking discovery calls, and syncing HubSpot and billing.",
+        outcome: "Response time dropped from 4 hours to under 15 seconds, lifting booked discovery calls by 47%."
       }
     ],
     relatedServices: [
@@ -710,73 +710,73 @@ export const servicesData: Record<string, ServiceItem> = {
     title: "AI Engineering",
     division: "YEQARI IT INFRASTRUCTURE",
     divisionSlug: "it-infrastructure",
-    divisionDescription: "Applied artificial intelligence, LLM orchestration, Retrieval-Augmented Generation (RAG), and custom autonomous agent pipelines.",
-    tagline: "Move beyond AI toys. Build deterministic, production-grade intelligence embedded into your software.",
-    heroSummary: "While others generate generic chatbots, YEQARI engineers production-grade artificial intelligence systems that solve concrete operational challenges. We build Retrieval-Augmented Generation (RAG) pipelines over proprietary company knowledge, autonomous agent workflows with human-in-the-loop gating, and fine-tuned domain models with strict privacy and cost controls.",
+    divisionDescription: "AI-driven digital transformation, autonomous AI & voice agents, multilingual chatbots, Enterprise RAG, and production ML systems.",
+    tagline: "Move beyond isolated AI experiments. Deploy AI agents, multilingual assistants, and enterprise transformation systems that deliver measurable ROI.",
+    heroSummary: "YEQARI engineers production-grade AI systems built around real business decisions and customer journeys. From AI Readiness Assessments and 2–4 week paid pilots to multilingual WhatsApp/Web/Voice AI agents (English, Sinhala, Tamil), Enterprise RAG knowledge engines, and legacy ERP AI integration, we build deterministic intelligence with strict privacy and cost governance.",
     problemSolved: {
-      headline: "Why 80% of Enterprise AI Proof-of-Concepts Fail in Production",
+      headline: "Why Isolated AI Tools Fail to Deliver Real Business Impact",
       points: [
         {
-          issue: "Hallucinations & Untrusted Outputs",
-          impact: "Uncontrolled LLM prompts output inaccurate facts or fabricate nonexistent policies, exposing businesses to legal and operational liabilities."
+          issue: "Disconnected Chat Demos Instead of Workflow Redesign",
+          impact: "Dropping a generic prompt box onto a website ignores intake, classification, knowledge retrieval, approvals, and CRM/ERP handoffs—yielding low adoption."
         },
         {
-          issue: "Runaway Token Costs & High Latency",
-          impact: "Naive prompt structures send entire documents on every query, generating sky-high OpenAI bills and sluggish 10-second response times."
+          issue: "Hallucinations, Runaway Token Bills & High Latency",
+          impact: "Uncontrolled LLM prompts fabricate answers, miss local-language nuance, and burn API budgets without semantic caching or evaluation benchmarks."
         },
         {
-          issue: "Data Privacy & Leaked Confidential IP",
-          impact: "Pumping proprietary business secrets into public third-party models breaches customer contracts and violates enterprise privacy compliance."
+          issue: "Legacy Silos & Data Privacy Risks",
+          impact: "Pumping sensitive customer, trade, or financial records into public models without PII redaction or API governance violates enterprise security."
         }
       ]
     },
     whatYeqariProvides: [
       {
-        title: "Enterprise RAG (Retrieval-Augmented Generation)",
-        description: "Vector database indexing (Pinecone/pgvector/Qdrant) with hybrid keyword and semantic retrieval, re-ranking, and deterministic citation backing.",
-        deliverables: ["Vector embedding chunking pipelines", "Hybrid search & re-ranking layers", "Strict factual citation verification"]
+        title: "AI Agents, Voice SDRs & Multilingual Chatbots",
+        description: "Autonomous inbound/outbound voice assistants, AI sales SDRs, and omnichannel chatbots across Website, WhatsApp, and Messenger—supporting English, Sinhala, and Tamil with instant CRM booking.",
+        deliverables: ["WhatsApp, Web & Messenger AI agents", "Inbound/outbound Voice AI pipelines", "Multi-language NLP & CRM handoff hooks"]
       },
       {
-        title: "Autonomous Agent Tool-Calling Workflows",
-        description: "Multi-agent systems equipped with deterministic API tool access (database queries, email dispatch, CRM updates) governed by human approval gates.",
-        deliverables: ["Deterministic tool-calling protocols", "State machine agent orchestration", "Human-in-the-loop review interfaces"]
+        title: "AI-Driven Digital Transformation & Readiness Pilots",
+        description: "Outcome-oriented AI Readiness & Use Case Assessments that baseline manual bottlenecks, launch scoped paid AI pilots, and integrate AI safely into legacy systems via API wrapping.",
+        deliverables: ["AI Readiness & ROI Roadmap", "2–4 week production pilot deployment", "Legacy API wrapping & governance layer"]
       },
       {
-        title: "Private & Air-Gapped Model Deployment",
-        description: "Deploying open-source state-of-the-art models (Llama 3, Mistral) on dedicated private cloud instances with zero third-party data logging.",
-        deliverables: ["Private vLLM/Ollama inference server", "Custom model quantization", "Zero-data-retention compliance guarantees"]
+        title: "Enterprise RAG, Predictive ML & Private Hosting",
+        description: "Hybrid vector/lexical retrieval (pgvector/Qdrant) with strict citations, predictive forecasting models, Computer Vision QA, and private vLLM/Ollama hosting with zero external data retention.",
+        deliverables: ["Cited Enterprise RAG pipelines", "Predictive analytics & vision models", "Private VPC / air-gapped LLM inference"]
       }
     ],
     keyCapabilities: [
-      { title: "Hybrid Lexical + Vector Retrieval", description: "Combining BM25 keyword precision with dense semantic vector embeddings for unmatched retrieval accuracy.", metric: ">95% Precision" },
-      { title: "Strict Guardrails & Hallucination Defense", description: "Automated output validation checking every generated token against factual context before displaying to users.", metric: "Zero Hallucination" },
-      { title: "Cost & Semantic Caching", description: "Redis semantic vector caching returning answers to frequent questions in under 10ms at zero token cost.", metric: "60% Token Savings" },
-      { title: "Enterprise Compliance & PII Redaction", description: "Real-time sanitization of personal identification numbers, credit cards, and confidential identifiers.", metric: "100% PII Redacted" }
+      { title: "Omnichannel & Multilingual AI", description: "Seamless customer support and lead qualification across Web, WhatsApp, Messenger, and Voice in English, Sinhala, and Tamil.", metric: "24/7 Omnichannel" },
+      { title: "Strict Grounding & Citations", description: "Hybrid BM25 + vector retrieval with factual verification guardrails before responses reach customers.", metric: ">95% Precision" },
+      { title: "Cost & Semantic Caching", description: "Redis semantic caching and model routing that cuts inference costs while keeping responses sub-second.", metric: "60% Token Savings" },
+      { title: "Enterprise Governance & PII Redaction", description: "Real-time masking of IDs, financial data, and confidential records with role-scoped tool approvals.", metric: "Zero Data Leakage" }
     ],
     typicalProcess: [
-      { step: "01", name: "AI Feasibility & Dataset Evaluation", description: "Auditing organizational documents, assessing retrieval complexity, and defining empirical evaluation metrics.", timeline: "Week 1–2" },
-      { step: "02", name: "Chunking, Embedding & Vector Indexing", description: "Designing optimal document chunking hierarchies, generating vector embeddings, and populating vector databases.", timeline: "Week 3" },
-      { step: "03", name: "Pipeline Architecture & Evaluation Benchmarking", description: "Building RAG pipelines, configuring re-ranking models, and running automated benchmark test suites.", timeline: "Week 4–5" },
-      { step: "04", name: "Safety Guardrails & Application Integration", description: "Wiring API endpoints into web/mobile apps, setting up token budget ceilings, and implementing PII filters.", timeline: "Week 6–7" },
-      { step: "05", name: "Production Observability & Feedback Loop", description: "Tracking user thumbs-up/down ratings, latency percentiles, and continuously retraining vector indices.", timeline: "Week 8" }
+      { step: "01", name: "AI Readiness & Use-Case Baseline", description: "Auditing operational workflows, data readiness, compliance constraints, and ranking highest-ROI AI opportunities.", timeline: "Week 1" },
+      { step: "02", name: "Paid AI Pilot & Evaluation Benchmark", description: "Standing up a focused pilot (RAG, WhatsApp agent, or document flow) against measurable accuracy and latency baselines.", timeline: "Week 2–3" },
+      { step: "03", name: "Agent, RAG & Legacy API Integration", description: "Wiring tool-calling protocols, multi-language prompts, CRM/ERP connectors, and human approval gates.", timeline: "Week 4–6" },
+      { step: "04", name: "Guardrails, PII Filtering & Load Testing", description: "Enforcing citation checks, token ceilings, fallback escalation, and edge-case stress testing.", timeline: "Week 7" },
+      { step: "05", name: "Production Telemetry & Continuous Tuning", description: "Monitoring resolution rates, latency percentiles, and refining retrieval indexes from real user feedback.", timeline: "Week 8+" }
     ],
     targetAudience: [
-      { profile: "Legal & Compliance Enterprises", description: "Firms needing instant, cited answers across thousands of complex regulatory documents and contracts." },
-      { profile: "Customer Support at Scale", description: "Organizations aiming to resolve 70%+ of customer support tickets autonomously with exact knowledge base accuracy." },
-      { profile: "Data-Rich Technology Startups", description: "Founders embedding intelligent generative features and predictive intelligence into their software platforms." }
+      { profile: "Growth SMEs & Service Brands (SL, UK & Global)", description: "Businesses wanting 24/7 AI sales SDRs, multilingual WhatsApp/web support bots, and automated booking." },
+      { profile: "Enterprises Modernizing Legacy Systems", description: "Organizations seeking AI Readiness roadmaps, paid pilots, and safe AI integration onto existing ERPs and databases." },
+      { profile: "Operations, Legal & Support Teams", description: "Teams resolving high-volume ticket queues, policy lookups, or forecasting with deterministic RAG and ML." }
     ],
     relevantUseCases: [
       {
-        clientType: "Commercial Real Estate Advisory",
-        challenge: "Advisors took 6 hours to manually read 100-page lease contracts to extract critical financial clauses and escalation terms.",
-        solution: "Built a secure private RAG intelligence platform that extracts 28 critical financial terms with exact page citations and confidence scores.",
-        outcome: "Contract review time reduced from 6 hours to 4 minutes with 99.4% accuracy across 1,200 commercial leases."
+        clientType: "Regional Retail & Service Enterprise",
+        challenge: "Support and sales teams were overwhelmed by daily inquiries across Website, WhatsApp, and Messenger in English, Sinhala, and Tamil.",
+        solution: "Deployed a multilingual AI agent connected to live inventory and CRM calendars with seamless human escalation.",
+        outcome: "Resolved 74% of inbound inquiries autonomously and increased qualified consultation bookings by 2.4x."
       },
       {
-        clientType: "Technical Support Engineering Firm",
-        challenge: "Tier-1 support reps were overwhelmed by 500+ daily tickets regarding complex machinery troubleshooting manuals.",
-        solution: "Engineered an AI copilot that suggests verified technical troubleshooting steps with schematic diagrams directly into Zendesk.",
-        outcome: "First-contact resolution improved by 54%, and average resolution time dropped from 48 minutes to 9 minutes."
+        clientType: "Enterprise Operations & Advisory",
+        challenge: "Analysts spent hours searching disconnected legacy policies and multi-page contracts while leadership needed a low-risk AI transformation roadmap.",
+        solution: "Delivered a 3-week AI Readiness Audit and private RAG knowledge copilot wrapped around existing databases with exact page citations.",
+        outcome: "Lookup and review cycles dropped from 6 hours to 4 minutes with 99.4% citation accuracy."
       }
     ],
     relatedServices: [
@@ -1145,18 +1145,18 @@ export const servicesData: Record<string, ServiceItem> = {
     },
     whatYeqariProvides: [
       {
-        title: "Technical & Programmatic SEO",
-        description: "Full audit of crawl budgets, schema markup, Core Web Vitals, backlink profiles, and scalable content architecture to win high-intent search queries.",
-        deliverables: ["Comprehensive technical SEO audit", "Schema.org structured data implementation", "High-intent keyword ranking roadmap"]
+        title: "Technical SEO, GEO & AEO (AI Search Visibility)",
+        description: "Win both Google search and AI answer engines (ChatGPT, Perplexity, Google AI Overviews) via structured JSON-LD schema, Core Web Vitals, entity authority, and high-intent content clusters.",
+        deliverables: ["Technical SEO + GEO/AEO audit", "Schema.org & entity graph setup", "High-intent keyword & AI citation roadmap"]
       },
       {
         title: "High-Intent Paid Search (Google Ads / Bing)",
-        description: "Meticulous single-intent ad groups, negative keyword scrubbers, and conversion-optimized landing pages with high quality scores.",
-        deliverables: ["Precision search campaign structures", "Continuous negative keyword pruning", "A/B tested ad copy variations"]
+        description: "Meticulous single-intent ad groups, negative keyword scrubbers, and smart lead-capture landing pages with high quality scores.",
+        deliverables: ["Precision search campaign structures", "Continuous negative keyword pruning", "A/B tested ad copy & smart funnel pages"]
       },
       {
         title: "Paid Social & Account-Based Marketing (ABM)",
-        description: "Hyper-targeted LinkedIn campaigns targeting specific company sizes, job titles, and industries, coupled with retargeting pixels.",
+        description: "Hyper-targeted LinkedIn and Meta campaigns targeting B2B decision-makers and regional/international buyers, paired with automated WhatsApp/CRM retargeting.",
         deliverables: ["ABM target account matching", "Multi-stage retargeting funnels", "Creative testing matrix"]
       }
     ],
