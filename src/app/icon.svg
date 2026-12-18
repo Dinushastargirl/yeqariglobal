@@ -1,0 +1,25 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="yeq-fav-grad" x1="4" y1="4" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#BCA4FF" />
+      <stop offset="50%" stop-color="#7046E8" />
+      <stop offset="100%" stop-color="#4B27A8" />
+    </linearGradient>
+  </defs>
+  <rect width="36" height="36" rx="9" fill="#15131C" />
+  <path
+    d="M8 8L17.5 19.5V29L21.5 25V19.5L28 8H23.2L19.5 14.8L15.8 8H8Z"
+    fill="url(#yeq-fav-grad)"
+  />
+  <ellipse
+    cx="18"
+    cy="18"
+    rx="15"
+    ry="6"
+    transform="rotate(-28 18 18)"
+    stroke="url(#yeq-fav-grad)"
+    stroke-width="1.6"
+    stroke-linecap="round"
+  />
+  <circle cx="29" cy="24" r="1.8" fill="#BCA4FF" />
+</svg>
