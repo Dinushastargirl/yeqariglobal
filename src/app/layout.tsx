@@ -20,7 +20,7 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
-    default: "YEQARI GLOBAL | Software Development, SaaS & AI Engineering",
+    default: "YEQARI GLOBAL | AI Engineering, SaaS & Web Development",
     template: "%s | YEQARI GLOBAL",
   },
   description: siteConfig.description,
@@ -32,12 +32,12 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: siteConfig.url,
     siteName: siteConfig.name,
-    title: "YEQARI GLOBAL | Software Development, SaaS & AI Engineering",
+    title: "YEQARI GLOBAL | AI Engineering, SaaS & Web Development",
     description: siteConfig.description,
   },
   twitter: {
     card: "summary_large_image",
-    title: "YEQARI GLOBAL | Software Development, SaaS & AI Engineering",
+    title: "YEQARI GLOBAL | AI Engineering, SaaS & Web Development",
     description: siteConfig.description,
   },
   robots: {
@@ -56,7 +56,7 @@ export default function RootLayout({
     "@type": "Organization",
     name: siteConfig.name,
     url: siteConfig.url,
-    email: siteConfig.emails[0],
+    email: siteConfig.email,
     description: siteConfig.description,
     slogan: siteConfig.tagline,
   };

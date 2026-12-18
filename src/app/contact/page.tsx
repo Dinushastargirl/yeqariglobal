@@ -7,7 +7,7 @@ import { siteConfig } from "@/data/site";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Have a software idea, an AI project or a business process that needs a better solution? Tell YEQARI GLOBAL about it.",
+    "Tell YEQARI GLOBAL about your idea, business challenge or technical requirements. We'll review your enquiry and get back to you within 24 business hours.",
   alternates: { canonical: "/contact" },
 };
 
@@ -21,11 +21,12 @@ export default function ContactPage() {
               START A PROJECT
             </p>
             <h1 className="mt-4 max-w-3xl font-display text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl">
-              Let&apos;s talk about what you&apos;re building.
+              Let&apos;s discuss what you&apos;re building.
             </h1>
             <p className="mt-6 max-w-2xl text-base leading-relaxed text-white/70 sm:text-lg">
-              Have a software idea, an AI project or a business process that
-              needs a better solution? Tell us about it.
+              Tell us about your idea, business challenge or technical
+              requirements. We&apos;ll review your enquiry and get back to you
+              within 24 business hours.
             </p>
           </FadeIn>
         </div>
@@ -40,22 +41,19 @@ export default function ContactPage() {
                   Direct Contact
                 </h2>
                 <p className="mt-3 text-sm leading-relaxed text-[#777381]">
-                  Prefer to reach out directly? Email our team and we&apos;ll
-                  respond with next steps.
+                  Prefer to reach out directly? Email our engineering team and
+                  we&apos;ll respond within 24 business hours.
                 </p>
               </div>
 
               <div className="mt-6 space-y-4">
-                {siteConfig.emails.map((email) => (
-                  <a
-                    key={email}
-                    href={`mailto:${email}`}
-                    className="flex items-center gap-3 rounded-2xl border border-[#15131C]/10 bg-[#F8F7FC] p-4 text-sm font-medium text-[#15131C] transition-colors hover:border-[#7046E8]"
-                  >
-                    <Mail className="h-4 w-4 text-[#7046E8] shrink-0" />
-                    <span className="break-all">{email}</span>
-                  </a>
-                ))}
+                <a
+                  href={`mailto:${siteConfig.email}`}
+                  className="flex items-center gap-3 rounded-2xl border border-[#15131C]/10 bg-[#F8F7FC] p-4 text-sm font-medium text-[#15131C] transition-colors hover:border-[#7046E8]"
+                >
+                  <Mail className="h-4 w-4 text-[#7046E8] shrink-0" />
+                  <span className="break-all">{siteConfig.email}</span>
+                </a>
 
                 <a
                   href={siteConfig.url}

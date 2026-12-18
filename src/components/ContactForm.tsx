@@ -4,12 +4,10 @@ import { useState, type FormEvent } from "react";
 import { ArrowRight, CheckCircle2, AlertCircle, Loader2 } from "lucide-react";
 
 const projectTypes = [
-  "SaaS Development",
-  "Custom Software",
-  "Website Development",
-  "Web Application",
+  "SaaS & Custom Software",
+  "Website & Web Application",
   "AI Engineering",
-  "AI Automation",
+  "AI Automation & Integrations",
   "Other",
 ];
 
@@ -17,19 +15,26 @@ const budgetOptions = [
   "Under $1,000",
   "$1,000–$3,000",
   "$3,000–$5,000",
-  "$5,000–$10,000",
-  "$10,000+",
+  "$5,000+",
+];
+
+const timelineOptions = [
+  "Immediately",
+  "Within 2–4 weeks",
+  "Within 1–3 months",
+  "Exploring / Not sure yet",
 ];
 
 export function ContactForm() {
   const [fullName, setFullName] = useState("");
   const [businessEmail, setBusinessEmail] = useState("");
   const [companyName, setCompanyName] = useState("");
+  const [country, setCountry] = useState("");
   const [projectType, setProjectType] = useState(projectTypes[0]);
-  const [estimatedBudget, setEstimatedBudget] = useState(budgetOptions[2]);
-  const [expectedTimeline, setExpectedTimeline] = useState("");
+  const [estimatedBudget, setEstimatedBudget] = useState(budgetOptions[1]);
+  const [expectedTimeline, setExpectedTimeline] = useState(timelineOptions[1]);
   const [projectDescription, setProjectDescription] = useState("");
-  const [website, setWebsite] = useState(""); // honeypot
+  const [website, setWebsite] = useState("");
 
   const [status, setStatus] = useState<"idle" | "submitting" | "success" | "error">("idle");
   const [feedback, setFeedback] = useState("");
@@ -47,6 +52,7 @@ export function ContactForm() {
           fullName,
           businessEmail,
           companyName,
+          country,
           projectType,
           estimatedBudget,
           expectedTimeline,
@@ -65,12 +71,13 @@ export function ContactForm() {
 
       setStatus("success");
       setFeedback(
-        data.message ?? "Thank you. Your project enquiry has been received."
+        data.message ??
+          "Thank you. We've received your enquiry and will respond within 24 business hours."
       );
       setFullName("");
       setBusinessEmail("");
       setCompanyName("");
-      setExpectedTimeline("");
+      setCountry("");
       setProjectDescription("");
     } catch {
       setStatus("error");
@@ -84,7 +91,6 @@ export function ContactForm() {
       className="rounded-3xl border border-[#15131C]/10 bg-[#F8F7FC] p-7 sm:p-10 space-y-6"
       noValidate
     >
-      {/* Honeypot field for spam protection */}
       <div className="hidden" aria-hidden="true">
         <label htmlFor="website">Website</label>
         <input
@@ -100,11 +106,8 @@ export function ContactForm() {
 
       <div className="grid gap-6 sm:grid-cols-2">
         <div>
-          <label
-            htmlFor="fullName"
-            className="block text-sm font-medium text-[#15131C]"
-          >
-            Full name <span className="text-[#7046E8]">*</span>
+          <label htmlFor="fullName" className="block text-sm font-medium text-[#15131C]">
+            Full Name <span className="text-[#7046E8]">*</span>
           </label>
           <input
             id="fullName"
@@ -119,11 +122,8 @@ export function ContactForm() {
         </div>
 
         <div>
-          <label
-            htmlFor="businessEmail"
-            className="block text-sm font-medium text-[#15131C]"
-          >
-            Business email <span className="text-[#7046E8]">*</span>
+          <label htmlFor="businessEmail" className="block text-sm font-medium text-[#15131C]">
+            Business Email <span className="text-[#7046E8]">*</span>
           </label>
           <input
             id="businessEmail"
@@ -140,11 +140,8 @@ export function ContactForm() {
 
       <div className="grid gap-6 sm:grid-cols-2">
         <div>
-          <label
-            htmlFor="companyName"
-            className="block text-sm font-medium text-[#15131C]"
-          >
-            Company name
+          <label htmlFor="companyName" className="block text-sm font-medium text-[#15131C]">
+            Company / Organisation
           </label>
           <input
             id="companyName"
@@ -158,31 +155,25 @@ export function ContactForm() {
         </div>
 
         <div>
-          <label
-            htmlFor="expectedTimeline"
-            className="block text-sm font-medium text-[#15131C]"
-          >
-            Expected timeline
+          <label htmlFor="country" className="block text-sm font-medium text-[#15131C]">
+            Country
           </label>
           <input
-            id="expectedTimeline"
-            name="expectedTimeline"
+            id="country"
+            name="country"
             type="text"
-            value={expectedTimeline}
-            onChange={(e) => setExpectedTimeline(e.target.value)}
-            placeholder="e.g. 4–8 weeks, Q2 launch"
+            value={country}
+            onChange={(e) => setCountry(e.target.value)}
+            placeholder="e.g. United Kingdom, UAE, Singapore"
             className="mt-2 w-full rounded-xl border border-[#15131C]/15 bg-white px-4 py-3 text-sm text-[#15131C] placeholder:text-[#777381]/60 focus:border-[#7046E8] focus:outline-none focus:ring-2 focus:ring-[#7046E8]/20"
           />
         </div>
       </div>
 
-      <div className="grid gap-6 sm:grid-cols-2">
+      <div className="grid gap-6 sm:grid-cols-3">
         <div>
-          <label
-            htmlFor="projectType"
-            className="block text-sm font-medium text-[#15131C]"
-          >
-            Project type <span className="text-[#7046E8]">*</span>
+          <label htmlFor="projectType" className="block text-sm font-medium text-[#15131C]">
+            Project Type <span className="text-[#7046E8]">*</span>
           </label>
           <select
             id="projectType"
@@ -200,11 +191,8 @@ export function ContactForm() {
         </div>
 
         <div>
-          <label
-            htmlFor="estimatedBudget"
-            className="block text-sm font-medium text-[#15131C]"
-          >
-            Estimated budget <span className="text-[#7046E8]">*</span>
+          <label htmlFor="estimatedBudget" className="block text-sm font-medium text-[#15131C]">
+            Estimated Budget <span className="text-[#7046E8]">*</span>
           </label>
           <select
             id="estimatedBudget"
@@ -220,14 +208,30 @@ export function ContactForm() {
             ))}
           </select>
         </div>
+
+        <div>
+          <label htmlFor="expectedTimeline" className="block text-sm font-medium text-[#15131C]">
+            Desired Timeline
+          </label>
+          <select
+            id="expectedTimeline"
+            name="expectedTimeline"
+            value={expectedTimeline}
+            onChange={(e) => setExpectedTimeline(e.target.value)}
+            className="mt-2 w-full rounded-xl border border-[#15131C]/15 bg-white px-4 py-3 text-sm text-[#15131C] focus:border-[#7046E8] focus:outline-none focus:ring-2 focus:ring-[#7046E8]/20"
+          >
+            {timelineOptions.map((t) => (
+              <option key={t} value={t}>
+                {t}
+              </option>
+            ))}
+          </select>
+        </div>
       </div>
 
       <div>
-        <label
-          htmlFor="projectDescription"
-          className="block text-sm font-medium text-[#15131C]"
-        >
-          Project description <span className="text-[#7046E8]">*</span>
+        <label htmlFor="projectDescription" className="block text-sm font-medium text-[#15131C]">
+          Project Overview <span className="text-[#7046E8]">*</span>
         </label>
         <textarea
           id="projectDescription"
@@ -236,7 +240,7 @@ export function ContactForm() {
           required
           value={projectDescription}
           onChange={(e) => setProjectDescription(e.target.value)}
-          placeholder="Tell us about what you're building, the problem you want to solve, and your goals."
+          placeholder="Tell us about your idea, business challenge, or technical requirements."
           className="mt-2 w-full rounded-xl border border-[#15131C]/15 bg-white px-4 py-3 text-sm text-[#15131C] placeholder:text-[#777381]/60 focus:border-[#7046E8] focus:outline-none focus:ring-2 focus:ring-[#7046E8]/20"
         />
       </div>
@@ -269,11 +273,11 @@ export function ContactForm() {
         {status === "submitting" ? (
           <>
             <Loader2 className="h-4 w-4 animate-spin" />
-            Sending Enquiry...
+            Sending Proposal Request...
           </>
         ) : (
           <>
-            Send Project Enquiry
+            Request a Proposal
             <ArrowRight className="h-4 w-4" />
           </>
         )}

@@ -5,7 +5,7 @@ import { WorkPortfolioClient } from "@/components/WorkPortfolioClient";
 export const metadata: Metadata = {
   title: "Our Work",
   description:
-    "Explore selected digital products, platforms, independent website concepts, and engineering explorations by YEQARI GLOBAL.",
+    "Selected Engineering Work — a growing collection of software products, digital experiences and engineering solutions by YEQARI GLOBAL.",
   alternates: { canonical: "/work" },
 };
 

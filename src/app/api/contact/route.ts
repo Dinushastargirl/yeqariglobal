@@ -4,18 +4,18 @@ interface ContactPayload {
   fullName?: string;
   businessEmail?: string;
   companyName?: string;
+  country?: string;
   projectType?: string;
   estimatedBudget?: string;
   projectDescription?: string;
   expectedTimeline?: string;
-  website?: string; // honeypot field
+  website?: string; // honeypot
 }
 
 export async function POST(request: Request) {
   try {
     const body = (await request.json()) as ContactPayload;
 
-    // Honeypot spam check
     if (body.website && body.website.trim().length > 0) {
       return NextResponse.json({ ok: true }, { status: 200 });
     }
@@ -43,26 +43,26 @@ export async function POST(request: Request) {
 
     if (projectDescription.length < 15) {
       return NextResponse.json(
-        { error: "Please provide a brief description of your project (at least 15 characters)." },
+        { error: "Please provide a brief project overview (at least 15 characters)." },
         { status: 400 }
       );
     }
 
-    // In production, connect this to your email/CRM provider (e.g. Resend, SendGrid, or webhook).
-    console.info("[YEQARI_ENQUIRY]", {
+    console.info("[YEQARI_PROPOSAL_REQUEST]", {
       fullName,
       businessEmail,
       companyName: body.companyName?.trim() || "N/A",
+      country: body.country?.trim() || "N/A",
       projectType,
       estimatedBudget,
-      expectedTimeline: body.expectedTimeline?.trim() || "Flexible",
+      expectedTimeline: body.expectedTimeline?.trim() || "Exploring / Not sure yet",
       receivedAt: new Date().toISOString(),
     });
 
     return NextResponse.json(
       {
         ok: true,
-        message: "Thank you. Your project enquiry has been received.",
+        message: "Thank you. We've received your enquiry and will respond within 24 business hours.",
       },
       { status: 200 }
     );

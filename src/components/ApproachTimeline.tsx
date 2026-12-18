@@ -7,31 +7,31 @@ import { FadeIn } from "./MotionPrimitives";
 const steps = [
   {
     number: "01",
-    title: "DISCOVER",
+    title: "Discover",
     description:
-      "We understand your business, challenges, goals and technical requirements.",
-    detail: "Stakeholder alignment, technical audit, and problem framing.",
+      "Understand the business, problem, users and objectives.",
+    detail: "Discovery calls, requirements mapping, and clear milestones.",
   },
   {
     number: "02",
-    title: "DESIGN",
+    title: "Architect",
     description:
-      "We define the solution architecture, user experience and development roadmap.",
-    detail: "System architecture, interface design, and milestone planning.",
+      "Define the technical approach, system architecture and project scope.",
+    detail: "System design, data modelling, and structured delivery plan.",
   },
   {
     number: "03",
-    title: "ENGINEER",
+    title: "Engineer",
     description:
-      "We develop, integrate and test the solution with a focus on quality and reliability.",
-    detail: "Clean code, automated testing, and iterative delivery.",
+      "Design, develop, integrate and test the solution.",
+    detail: "Regular progress demonstrations and review checkpoints.",
   },
   {
     number: "04",
-    title: "DEPLOY & EVOLVE",
+    title: "Launch & Evolve",
     description:
-      "We launch the solution, provide handover and support its continued improvement.",
-    detail: "Production deployment, documentation, and ongoing evolution.",
+      "Deploy, document, hand over and support the next stage.",
+    detail: "Production deployment, technical handover, and ongoing support.",
   },
 ];
 
@@ -47,17 +47,15 @@ export function ApproachTimeline() {
               HOW WE WORK
             </p>
             <h2 className="mt-4 font-display text-3xl font-bold tracking-tight text-[#15131C] sm:text-4xl lg:text-5xl">
-              From the first conversation to the final deployment.
+              From possibility to production.
             </h2>
             <p className="mt-5 text-base leading-relaxed text-[#777381] sm:text-lg">
-              Great technology starts with understanding the problem. Our
-              approach brings clarity, thoughtful design and engineering
-              discipline to every project.
+              Structured engineering delivery with regular updates, review
+              points and clear milestones at every stage.
             </p>
           </div>
         </FadeIn>
 
-        {/* Interactive 4-Step Timeline */}
         <div className="mt-14 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
           {steps.map((step, index) => {
             const isActive = activeStep === index;

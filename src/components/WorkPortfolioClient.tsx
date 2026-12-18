@@ -1,59 +1,92 @@
 "use client";
 
-import { useState } from "react";
-import { projects, projectFilters, type ProjectFilterCategory } from "@/data/projects";
-import { ProjectCard } from "./ProjectCard";
+import Link from "next/link";
+import { ArrowRight, Layers } from "lucide-react";
+import { projects, type CaseStudy } from "@/data/projects";
 
-export function WorkPortfolioClient() {
-  const [activeFilter, setActiveFilter] = useState<ProjectFilterCategory>("All");
-
-  const filteredProjects =
-    activeFilter === "All"
-      ? projects
-      : projects.filter((p) => p.filterCategory === activeFilter);
-
+function CaseStudyCard({ project }: { project: CaseStudy }) {
   return (
-    <div>
-      {/* Filter Pills */}
-      <div className="flex flex-wrap gap-2.5" role="tablist" aria-label="Filter projects by category">
-        {projectFilters.map((filter) => {
-          const isActive = activeFilter === filter;
-          return (
-            <button
-              key={filter}
-              type="button"
-              role="tab"
-              aria-selected={isActive}
-              onClick={() => setActiveFilter(filter)}
-              className={`rounded-full px-4 py-2 text-sm font-medium transition-all ${
-                isActive
-                  ? "bg-[#7046E8] text-white shadow-sm"
-                  : "bg-[#F8F7FC] text-[#777381] hover:bg-[#EEE8FF] hover:text-[#4B27A8] border border-[#15131C]/8"
-              }`}
-            >
-              {filter}
-            </button>
-          );
-        })}
-      </div>
-
-      {/* Project Grid */}
-      {filteredProjects.length > 0 ? (
-        <div className="mt-10 grid gap-7 md:grid-cols-2">
-          {filteredProjects.map((project) => (
-            <ProjectCard key={project.id} project={project} />
-          ))}
+    <article className="flex flex-col justify-between rounded-2xl border border-[#15131C]/10 bg-white p-7 transition-all duration-300 hover:border-[#7046E8]/45 hover:shadow-[0_20px_48px_-16px_rgba(112,70,232,0.16)]">
+      <div>
+        <div className="flex items-center justify-between gap-2">
+          <span className="text-xs font-semibold uppercase tracking-[0.16em] text-[#7046E8]">
+            {project.category}
+          </span>
+          <span className="rounded-full bg-[#EEE8FF] px-3 py-1 text-[11px] font-medium text-[#4B27A8]">
+            {project.type}
+          </span>
         </div>
-      ) : (
-        <div className="mt-10 rounded-2xl border border-[#15131C]/10 bg-[#F8F7FC] p-12 text-center">
-          <p className="text-base font-medium text-[#15131C]">
-            No public concepts listed under {activeFilter} yet.
-          </p>
-          <p className="mt-2 text-sm text-[#777381]">
-            Contact us to discuss custom {activeFilter.toLowerCase()} capabilities.
-          </p>
+        <h3 className="mt-4 font-display text-2xl font-bold text-[#15131C]">
+          {project.title}
+        </h3>
+        <p className="mt-3 text-sm leading-relaxed text-[#777381]">
+          {project.overview}
+        </p>
+        {project.technologyStack.length > 0 && (
+          <div className="mt-5 flex flex-wrap gap-2">
+            {project.technologyStack.map((tech) => (
+              <span
+                key={tech}
+                className="rounded-lg bg-[#F8F7FC] border border-[#15131C]/8 px-2.5 py-1 text-xs font-medium text-[#15131C]"
+              >
+                {tech}
+              </span>
+            ))}
+          </div>
+        )}
+      </div>
+      {project.demoUrl && (
+        <div className="mt-6 pt-4 border-t border-[#15131C]/8">
+          <a
+            href={project.demoUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#7046E8] hover:text-[#4B27A8]"
+          >
+            View Project
+            <ArrowRight className="h-4 w-4" />
+          </a>
         </div>
       )}
+    </article>
+  );
+}
+
+export function WorkPortfolioClient() {
+  const published = projects.filter((p) => p.status === "Published");
+
+  if (published.length === 0) {
+    return (
+      <div className="rounded-3xl border border-[#15131C]/10 bg-[#F8F7FC] p-10 sm:p-14 text-center">
+        <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-2xl bg-[#EEE8FF] text-[#7046E8]">
+          <Layers className="h-6 w-6" />
+        </div>
+        <h3 className="mt-6 font-display text-2xl font-bold text-[#15131C]">
+          Selected work is being prepared for publication
+        </h3>
+        <p className="mx-auto mt-3 max-w-xl text-sm leading-relaxed text-[#777381] sm:text-base">
+          We are documenting recent software, web application and AI
+          engineering builds into structured case studies. In the meantime,
+          reach out to discuss your project requirements.
+        </p>
+        <div className="mt-8">
+          <Link
+            href="/contact"
+            className="inline-flex items-center gap-2 rounded-full bg-[#7046E8] px-7 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-[#4B27A8]"
+          >
+            Discuss Your Project
+            <ArrowRight className="h-4 w-4" />
+          </Link>
+        </div>
+      </div>
+    );
+  }
+
+  return (
+    <div className="grid gap-7 md:grid-cols-2">
+      {published.map((project) => (
+        <CaseStudyCard key={project.id} project={project} />
+      ))}
     </div>
   );
 }

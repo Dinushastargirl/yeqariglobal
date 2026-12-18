@@ -8,26 +8,28 @@ export function Footer() {
     <footer className="bg-[#15131C] text-white border-t border-white/10">
       <div className="mx-auto max-w-7xl px-5 py-16 sm:px-8 lg:px-10 lg:py-20">
         <div className="grid gap-12 lg:grid-cols-12">
-          {/* Brand Column */}
           <div className="lg:col-span-4 space-y-5">
             <YeqariLogo dark />
             <p className="text-sm font-medium text-[#BCA4FF]">
               {siteConfig.tagline}
             </p>
             <p className="text-sm leading-relaxed text-white/65 max-w-sm">
-              We design, develop and engineer custom software, SaaS products and
-              intelligent AI solutions for businesses ready to think beyond the
-              ordinary.
+              We design, engineer and deliver custom software, web applications
+              and AI-powered systems for ambitious businesses.
             </p>
           </div>
 
-          {/* Navigation Columns */}
           <div className="grid grid-cols-1 gap-10 sm:grid-cols-3 lg:col-span-8">
             <div>
               <h3 className="font-display text-xs font-semibold uppercase tracking-[0.18em] text-[#BCA4FF]">
                 Company
               </h3>
               <ul className="mt-4 space-y-3 text-sm text-white/70">
+                <li>
+                  <Link href="/" className="hover:text-white transition-colors">
+                    Home
+                  </Link>
+                </li>
                 <li>
                   <Link href="/about" className="hover:text-white transition-colors">
                     About
@@ -41,11 +43,6 @@ export function Footer() {
                 <li>
                   <Link href="/solutions" className="hover:text-white transition-colors">
                     Solutions
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/startup" className="hover:text-white transition-colors">
-                    Startup Hub
                   </Link>
                 </li>
                 <li>
@@ -89,17 +86,15 @@ export function Footer() {
                 Contact
               </h3>
               <ul className="mt-4 space-y-3 text-sm text-white/70">
-                {siteConfig.emails.map((email) => (
-                  <li key={email}>
-                    <a
-                      href={`mailto:${email}`}
-                      className="inline-flex items-center gap-2 hover:text-white transition-colors break-all"
-                    >
-                      <Mail className="h-3.5 w-3.5 text-[#BCA4FF] shrink-0" />
-                      {email}
-                    </a>
-                  </li>
-                ))}
+                <li>
+                  <a
+                    href={`mailto:${siteConfig.email}`}
+                    className="inline-flex items-center gap-2 hover:text-white transition-colors break-all"
+                  >
+                    <Mail className="h-3.5 w-3.5 text-[#BCA4FF] shrink-0" />
+                    {siteConfig.email}
+                  </a>
+                </li>
                 <li>
                   <a
                     href={siteConfig.url}
