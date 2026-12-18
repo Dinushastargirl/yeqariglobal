@@ -79,18 +79,21 @@ export function Navbar() {
   }, [pathname]);
 
   return (
-    <header
-      className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
-        scrolled
-          ? "bg-white/90 backdrop-blur-md border-b border-[#15131C]/8 shadow-[0_4px_24px_-12px_rgba(21,19,28,0.12)]"
-          : "bg-white/70 backdrop-blur-sm border-b border-transparent"
-      }`}
-    >
-      <div className="mx-auto flex h-18 max-w-7xl items-center justify-between px-5 sm:px-8 lg:px-10">
+    <header className="fixed inset-x-0 top-0 z-50 px-4 pt-3 sm:px-6 lg:px-8 pointer-events-none">
+      <div
+        className={`pointer-events-auto mx-auto flex h-16 max-w-7xl items-center justify-between rounded-2xl px-4 sm:px-6 transition-all duration-300 ${
+          scrolled
+            ? "bg-white/92 backdrop-blur-xl border border-[#15131C]/10 shadow-[0_12px_36px_-12px_rgba(21,19,28,0.14)]"
+            : "bg-white/80 backdrop-blur-md border border-[#15131C]/8 shadow-[0_4px_20px_-10px_rgba(21,19,28,0.08)]"
+        }`}
+      >
         <YeqariLogo />
 
         {/* Desktop Nav */}
-        <nav className="hidden items-center gap-1 lg:flex" aria-label="Primary Navigation">
+        <nav
+          className="hidden items-center gap-1 rounded-full bg-[#F8F7FC] p-1 border border-[#15131C]/6 lg:flex"
+          aria-label="Primary Navigation"
+        >
           {siteConfig.navLinks.map((item) => {
             const isActive =
               item.href === "/" ? pathname === "/" : pathname.startsWith(item.href);
@@ -98,20 +101,20 @@ export function Navbar() {
               <Link
                 key={item.href}
                 href={item.href}
-                className={`relative px-3.5 py-2 text-sm font-medium transition-colors rounded-lg ${
+                className={`relative px-4 py-1.5 text-sm font-medium transition-colors rounded-full ${
                   isActive
-                    ? "text-[#7046E8]"
-                    : "text-[#15131C]/80 hover:text-[#15131C] hover:bg-[#F8F7FC]"
+                    ? "text-[#4B27A8]"
+                    : "text-[#15131C]/75 hover:text-[#15131C]"
                 }`}
               >
-                {item.label}
                 {isActive && (
                   <motion.span
                     layoutId="nav-active-pill"
-                    className="absolute inset-x-3.5 -bottom-0.5 h-0.5 rounded-full bg-[#7046E8]"
+                    className="absolute inset-0 rounded-full bg-white shadow-xs border border-[#15131C]/6"
                     transition={{ type: "spring", stiffness: 380, damping: 30 }}
                   />
                 )}
+                <span className="relative z-10">{item.label}</span>
               </Link>
             );
           })}
@@ -120,7 +123,7 @@ export function Navbar() {
         <div className="hidden items-center gap-3 lg:flex">
           <Link
             href="/contact"
-            className="inline-flex items-center gap-2 rounded-full bg-[#7046E8] px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-all hover:bg-[#4B27A8] hover:shadow-[0_8px_24px_-6px_rgba(112,70,232,0.5)] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#7046E8] focus-visible:ring-offset-2"
+            className="inline-flex items-center gap-2 rounded-full bg-[#15131C] px-5 py-2.5 text-sm font-semibold text-white transition-all hover:bg-[#7046E8] hover:shadow-[0_8px_24px_-6px_rgba(112,70,232,0.5)] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#7046E8] focus-visible:ring-offset-2"
           >
             Start a Project
             <ArrowUpRight className="h-4 w-4" />
@@ -131,7 +134,7 @@ export function Navbar() {
         <button
           type="button"
           onClick={() => setMobileOpen((prev) => !prev)}
-          className="inline-flex items-center justify-center rounded-lg p-2 text-[#15131C] hover:bg-[#F8F7FC] lg:hidden focus:outline-none focus-visible:ring-2 focus-visible:ring-[#7046E8]"
+          className="inline-flex items-center justify-center rounded-xl p-2 text-[#15131C] hover:bg-[#F8F7FC] lg:hidden focus:outline-none focus-visible:ring-2 focus-visible:ring-[#7046E8]"
           aria-label={mobileOpen ? "Close menu" : "Open menu"}
           aria-expanded={mobileOpen}
         >
@@ -143,13 +146,13 @@ export function Navbar() {
       <AnimatePresence>
         {mobileOpen && (
           <motion.div
-            initial={{ opacity: 0, height: 0 }}
-            animate={{ opacity: 1, height: "auto" }}
-            exit={{ opacity: 0, height: 0 }}
-            transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
-            className="overflow-hidden border-b border-[#15131C]/10 bg-white lg:hidden"
+            initial={{ opacity: 0, y: -8 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: -8 }}
+            transition={{ duration: 0.2, ease: [0.22, 1, 0.36, 1] }}
+            className="pointer-events-auto mx-auto mt-2 max-w-7xl overflow-hidden rounded-2xl border border-[#15131C]/10 bg-white/95 backdrop-blur-xl shadow-xl lg:hidden"
           >
-            <nav className="flex flex-col gap-1 px-5 py-5" aria-label="Mobile Navigation">
+            <nav className="flex flex-col gap-1 px-4 py-4" aria-label="Mobile Navigation">
               {siteConfig.navLinks.map((item) => {
                 const isActive =
                   item.href === "/" ? pathname === "/" : pathname.startsWith(item.href);
@@ -167,7 +170,7 @@ export function Navbar() {
                   </Link>
                 );
               })}
-              <div className="mt-3 pt-3 border-t border-[#15131C]/8">
+              <div className="mt-2 pt-3 border-t border-[#15131C]/8">
                 <Link
                   href="/contact"
                   className="flex w-full items-center justify-center gap-2 rounded-full bg-[#7046E8] px-5 py-3 text-base font-semibold text-white transition-colors hover:bg-[#4B27A8]"

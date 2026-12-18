@@ -118,16 +118,18 @@ export default function HomePage() {
 
             <div className="lg:col-span-5">
               <FadeIn delay={0.2} direction="none">
-                <div className="relative overflow-hidden rounded-3xl border border-[#7046E8]/20 bg-[#15131C] shadow-[0_24px_60px_-16px_rgba(112,70,232,0.35)]">
-                  <video
-                    src="/intro%20video/yeqari%20global%20hero%20reel.mp4"
-                    autoPlay
-                    loop
-                    muted
-                    playsInline
-                    preload="metadata"
-                    className="aspect-video w-full object-cover"
-                  />
+                <div className="relative rounded-3xl bg-gradient-to-br from-[#EEE8FF] via-white to-[#BCA4FF]/30 p-2 shadow-[0_24px_64px_-18px_rgba(112,70,232,0.28)] border border-[#7046E8]/15">
+                  <div className="overflow-hidden rounded-2xl bg-white">
+                    <video
+                      src="/intro%20video/yeqari%20global%20hero%20reel.mp4"
+                      autoPlay
+                      loop
+                      muted
+                      playsInline
+                      preload="metadata"
+                      className="aspect-video w-full object-cover"
+                    />
+                  </div>
                 </div>
               </FadeIn>
             </div>
